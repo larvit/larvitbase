@@ -1,6 +1,6 @@
 {
   "name": "larvitbase",
-  "version": "4.0.147",
+  "version": "4.0.148",
   "description": "http application base framework",
   "main": "index.js",
   "scripts": {
@@ -37,7 +37,7 @@
     "tape": "5.11.0"
   },
   "dependencies": {
-    "larvitutils": "5.1.219",
+    "larvitutils": "5.1.220",
     "uuid": "11.1.0"
   }
 }
